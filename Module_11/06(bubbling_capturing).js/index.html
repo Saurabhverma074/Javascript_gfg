@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #form{
+            /* display: flex; */
+         /* justify-content: space-around; */
+        align-items: center;
+         height: 200px; /* Example height for the parent */
+         border: 1px solid black;
+        }
+        #div{
+             flex: 1; /* Allows the child div to grow and shrink, taking equal space */
+  background-color: lightblue;
+  padding: 10px;
+  margin: 5px;
+        }
+        #p{
+             flex: 1; /* Allows the child div to grow and shrink, taking equal space */
+  background-color: orangered;
+  padding: 10px;
+  margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-heading">
+        <hi class="title">GeeksForGeeks</hi>
+    </div>
+
+    <form id="form">
+        form 
+        <div id="div">
+            Div 
+            <p id="p">Para</p>
+        </div>
+
+    </form>
+    <script src="index.js"></script>
+</body>
+</html>

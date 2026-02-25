@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        .container{
+            /* list-style: none; */
+            display: flex; 
+            flex-direction: column;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>window Object</h1>
+    <div class="container">
+        <button id="showUrl">Show Cuurent URL</button>
+        <button id="redirect">Redirect to google</button>
+        <button id="screenInfo">Show Screen Information</button>
+        <button id="showAlert" onclick="clickAlert()">Alert Box</button>
+        <button id="showConfirm" onclick="showConfirm()">Confirm Box</button>
+        <button id="showPrompt" onclick="showPrompt()">Prompt Box</button>
+    </div>
+
+    <script>
+
+        var yourName='I dont Know!';
+        console.log(window);
+
+        function clickAlert(){
+            window.alert('not anything happen !!')
+        }
+
+        function showConfirm(){
+            const result=confirm("Do you like to visit google page")
+            // console.log(result);
+            if(result){
+                window.location.href='https://google.com'
+            }
+        }
+
+        function showPrompt(){
+            const result=prompt('what is your age');
+
+            // console.log(result);
+            if(Number(result)>=18){
+                alert('you are eligible to vote');
+            }
+        }
+    </script>
+</body>
+</html>
